@@ -3,11 +3,11 @@
  "total_rows": 125102,
  "chains": {
   "hagebau_at": {
-   "products": 38697,
+   "products": 78097,
    "price_changes": 0,
    "suspicious_changes": 0,
    "expired": 0,
-   "seconds": 18004.2
+   "seconds": 18004.8
   }
  }
 }
