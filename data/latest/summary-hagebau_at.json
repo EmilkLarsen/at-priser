@@ -2,11 +2,11 @@
  "date": "2026-12-28",
  "chains": {
   "hagebau_at": {
-   "products": 111905,
+   "products": 124928,
    "price_changes": 0,
    "suspicious_changes": 0,
-   "expired": 0,
-   "seconds": 18003.8
+   "expired": 386,
+   "seconds": 6081.0
   }
  }
 }
